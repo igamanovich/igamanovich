@@ -4,8 +4,6 @@
 
 I work with **Java, TypeScript and JavaScript** and build products across many domains: banking, healthcare, telecom, hospitality, HR tech and education.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-igamanovich-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igamanovich)
-
 ## What I work with
 
 **Languages**
