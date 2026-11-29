@@ -30,12 +30,12 @@ I work with **Java, TypeScript and JavaScript** and build products across many d
 
 ## Projects I'm working on
 
-### 🎓 TutoRoom
+### TutoRoom
 An app for teachers, tutors and students: run lessons and video calls, solve problems together and handle homework in one place. *Coming soon.*
 
 <img src="assets/tutoroom.webp" alt="TutoRoom: home, schedule, students and settings screens" width="100%">
 
-### 🧠 Tech Recall
+### Tech Recall
 A project for continuous learning, made for engineers in the 21st century. *Available for download in early 2027.*
 
 <img src="assets/tech-recall.webp" alt="Tech Recall: daily training, coding task, system design simulator and quiz screens" width="100%">
@@ -43,7 +43,7 @@ A project for continuous learning, made for engineers in the 21st century. *Avai
 ### 📈 StockPerformer
 An app that teaches stock trading, from the basics to real, consistent results.
 
-### 🚀 [multilaunch](https://github.com/igamanovich/multilaunch)
+### [Multilaunch](https://github.com/igamanovich/multilaunch)
 A monorepo platform for launching many branded sites from one codebase, with a shared UI kit and design system. *Coming soon.*
 
 <!-- Screenshot: upload to assets/ in this repo, then uncomment
