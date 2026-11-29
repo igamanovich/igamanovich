@@ -40,7 +40,7 @@ A project for continuous learning, made for engineers in the 21st century. *Avai
 
 <img src="assets/tech-recall.webp" alt="Tech Recall: daily training, coding task, system design simulator and quiz screens" width="100%">
 
-### 📈 StockPerformer
+### StockPerformer
 An app that teaches stock trading, from the basics to real, consistent results.
 
 ### [Multilaunch](https://github.com/igamanovich/multilaunch)
