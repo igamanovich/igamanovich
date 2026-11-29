@@ -40,19 +40,12 @@ I work with **Java, TypeScript and JavaScript** and build products across many d
 ### 🎓 TutoRoom
 An app for teachers. *Coming soon.*
 
-<!-- Screenshot: upload to assets/ in this repo, then uncomment
-<img src="assets/tutoroom.png" alt="TutoRoom screenshot" width="720">
--->
+<img src="assets/tutoroom.webp" alt="TutoRoom: home, schedule, students and settings screens" width="100%">
 
 ### 🧠 Tech Recall
 A project for continuous learning, made for engineers in the 21st century. *Available for download in early 2027.*
 
-<!-- Screenshots: upload to assets/ in this repo, then uncomment
-<p>
-  <img src="assets/tech-recall-1.png" alt="Tech Recall screenshot 1" width="360">
-  <img src="assets/tech-recall-2.png" alt="Tech Recall screenshot 2" width="360">
-</p>
--->
+<img src="assets/tech-recall.webp" alt="Tech Recall: daily training, coding task, system design simulator and quiz screens" width="100%">
 
 ### 📈 StockPerformer
 An app that teaches stock trading, from the basics to real, consistent results.
