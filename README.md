@@ -1,6 +1,6 @@
 # Hi, I'm Ivan 👋
 
-**Senior Software Engineer** · Amsterdam, the Netherlands
+**Senior Software Engineer**
 
 I work with **Java, TypeScript and JavaScript** and build products across many domains: banking, healthcare, telecom, hospitality, HR tech and education.
 
@@ -28,17 +28,10 @@ I work with **Java, TypeScript and JavaScript** and build products across many d
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat&logo=tailwindcss&logoColor=38BDF8)
 
-**Tooling & testing**
-![Nx](https://img.shields.io/badge/Nx-143055?style=flat&logo=nx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat&logo=storybook&logoColor=white)
-
 ## Projects I'm working on
 
 ### 🎓 TutoRoom
-An app for teachers. *Coming soon.*
+An app for teachers, tutors and students: run lessons and video calls, solve problems together and handle homework in one place. *Coming soon.*
 
 <img src="assets/tutoroom.webp" alt="TutoRoom: home, schedule, students and settings screens" width="100%">
 
@@ -51,4 +44,8 @@ A project for continuous learning, made for engineers in the 21st century. *Avai
 An app that teaches stock trading, from the basics to real, consistent results.
 
 ### 🚀 [multilaunch](https://github.com/igamanovich/multilaunch)
-A monorepo platform for launching many branded sites from one codebase, with a shared UI kit and design system. Built with Nx, Next.js and React.
+A monorepo platform for launching many branded sites from one codebase, with a shared UI kit and design system. *Coming soon.*
+
+<!-- Screenshot: upload to assets/ in this repo, then uncomment
+<img src="assets/multilaunch.webp" alt="multilaunch screens" width="100%">
+-->
