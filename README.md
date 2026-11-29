@@ -45,7 +45,7 @@ An app for teachers. *Coming soon.*
 -->
 
 ### 🧠 Tech Recall
-A project for continuous learning, made for engineers in the 21st century. *Coming soon: available for download.*
+A project for continuous learning, made for engineers in the 21st century. *Available for download in early 2027.*
 
 <!-- Screenshots: upload to assets/ in this repo, then uncomment
 <p>
