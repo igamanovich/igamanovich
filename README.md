@@ -44,8 +44,6 @@ A project for continuous learning, made for engineers in the 21st century. *Now 
 An app that teaches stock trading, from the basics to real, consistent results. *Beta testing opens in Q1 2027.*
 
 ### 🚀 [multilaunch](https://github.com/igamanovich/multilaunch)
-A monorepo platform for launching many branded sites from one codebase, with a shared UI kit and design system. *Coming soon.*
+One codebase, many brands: a Next.js monorepo where each site is a typed config. Includes a shared UI kit, theming, three demo sites and a site generator. *In active development.*
 
-<!-- Screenshot: upload to assets/ in this repo, then uncomment
-<img src="assets/multilaunch.webp" alt="multilaunch screens" width="100%">
--->
+<img src="assets/multilaunch.webp" alt="Three demo sites built with multilaunch" width="100%">
