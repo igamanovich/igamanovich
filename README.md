@@ -4,6 +4,8 @@
 
 I work with **Java, TypeScript and JavaScript** and build products across many domains: banking, healthcare, telecom, hospitality, HR tech and education.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-igamanovich-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igamanovich)
+
 ## What I work with
 
 **Languages**
@@ -28,20 +30,20 @@ I work with **Java, TypeScript and JavaScript** and build products across many d
 
 ## Projects I'm working on
 
-### TutoRoom
-An app for teachers, tutors and students: run lessons and video calls, solve problems together and handle homework in one place. *Coming soon.*
+### 🎓 TutoRoom
+An app for teachers, tutors and students: run lessons and video calls, solve problems together and handle homework in one place. *Now in beta testing. Want to try it? Email me, the address is on my profile.*
 
 <img src="assets/tutoroom.webp" alt="TutoRoom: home, schedule, students and settings screens" width="100%">
 
-### Tech Recall
-A project for continuous learning, made for engineers in the 21st century. *Available for download in early 2027.*
+### 🧠 Tech Recall
+A project for continuous learning, made for engineers in the 21st century. *Now in beta testing. Want to try it? Email me, the address is on my profile.*
 
 <img src="assets/tech-recall.webp" alt="Tech Recall: daily training, coding task, system design simulator and quiz screens" width="100%">
 
-### StockPerformer
-An app that teaches stock trading, from the basics to real, consistent results.
+### 📈 StockPerformer
+An app that teaches stock trading, from the basics to real, consistent results. *Beta testing opens in Q1 2027.*
 
-### [Multilaunch](https://github.com/igamanovich/multilaunch)
+### 🚀 [multilaunch](https://github.com/igamanovich/multilaunch)
 A monorepo platform for launching many branded sites from one codebase, with a shared UI kit and design system. *Coming soon.*
 
 <!-- Screenshot: upload to assets/ in this repo, then uncomment
