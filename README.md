@@ -31,12 +31,12 @@ I work with **Java, TypeScript and JavaScript** and build products across many d
 ## Projects I'm working on
 
 ### TutoRoom
-An app for teachers, tutors and students: run lessons and video calls, solve problems together and handle homework in one place. *Now in beta testing. Want to try it? Email me, the address is on my profile.*
+An app for teachers, tutors and students: run lessons and video calls, solve problems together and handle homework in one place. *Now in beta testing, email me for access (address on my profile).*
 
 <img src="assets/tutoroom.webp" alt="TutoRoom: home, schedule, students and settings screens" width="100%">
 
 ### Tech Recall
-A project for continuous learning, made for engineers in the 21st century. *Now in beta testing. Want to try it? Email me, the address is on my profile.*
+A learning platform for engineers who want to stay sharp: spaced review, hands-on coding tasks and system design simulations, about 15 minutes a day. *Now in beta testing, email me for access (address on my profile).*
 
 <img src="assets/tech-recall.webp" alt="Tech Recall: daily training, coding task, system design simulator and quiz screens" width="100%">
 
